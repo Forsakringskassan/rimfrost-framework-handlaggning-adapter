@@ -2,6 +2,21 @@
 
 Changelog of rimfrost-framework-handlaggning-adapter.
 
+## 2.1.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([94539](https://github.com/Forsakringskassan/rimfrost-framework-handlaggning-adapter/commit/945396411ea7d7e) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2 ([58e00](https://github.com/Forsakringskassan/rimfrost-framework-handlaggning-adapter/commit/58e000fd2a8a76e) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([30d56](https://github.com/Forsakringskassan/rimfrost-framework-handlaggning-adapter/commit/30d56c0a575374c) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([942d8](https://github.com/Forsakringskassan/rimfrost-framework-handlaggning-adapter/commit/942d864b223869d) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([11e23](https://github.com/Forsakringskassan/rimfrost-framework-handlaggning-adapter/commit/11e238b2986cbda) renovate[bot])  
 ## 2.0.0 (2026-11-27)
 
 ### Breaking changes
